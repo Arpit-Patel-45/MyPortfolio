@@ -1,0 +1,160 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins','Sanas-serif';
+    box-sizing: border-box;
+    scrollbar-width: none;
+}
+body{
+    background-color: #080808;
+    
+    color: #fff;
+    
+}
+#header{
+
+    width: 100%;
+    height: 100vr;
+    background-position: center;
+}
+.container{
+    padding: 10px, 10%;
+}
+
+nav{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    background-color: #0f0f0f;
+    position: sticky;
+}
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin:20px;
+
+}
+nav ul li a{
+    
+    margin-right: 40px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    position: relative; 
+    
+}
+
+nav ul li a::after{
+    content:'';
+    width: 0%;
+    height: 3px;
+    background:#ff004f;
+     position: absolute; 
+    left:0; 
+    bottom:-6px;  
+transition-duration: 0.5s;
+}
+nav ul li a:hover::after{
+    width: 100%;
+}
+.logo{
+    margin-left: 10px;
+width: 150px;
+height: 100px;
+
+}
+
+.card{
+    padding: 0 15px;
+    display: flex;
+    flex-wrap: wrap;
+     align-items: center;
+    justify-content: space-around;
+    gap: 5rem;
+}
+ 
+.intro{
+/* flex: 1; */
+font-family: 'Poppins','Sands-serif';
+font-size: 30px;
+margin-top: 60px;
+} 
+
+ img{
+    width: 100%;
+    max-width: 400px;
+    object-fit: cover;
+    vertical-align: middle; 
+    transition-duration: 0.5s;
+    transition:ease-in-out;
+}
+/* .profile{
+    overflow: hidden;
+} */
+.profile:hover{
+    transform: scale(1.2);
+}
+p{
+    padding-left:20px ;
+}
+h4{
+    padding: 15px 25px;
+  
+}
+h4 span{
+      color:orangered;
+}
+h1 span{
+     color: orangered;
+}
+ h3 span {
+    color:orangered;
+}
+
+.bottom{
+    background-color: #0f0f0f;
+    margin-top: 50px;
+    height: 80px;
+    padding: 30px 0px;
+    color: #fff;
+   
+}
+ul{
+     display: flex;
+    justify-content: space-around;
+    list-style-type: none;
+}
+
+footer ul li a{
+     text-decoration: none;
+    margin-right: 40px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    /* position: relative;  */
+}
+footer ul li a::after{
+   content:'';
+    width: 0%;
+    height: 3px;
+    background:#ff004f;
+    /* position: absolute;  */
+    /* left:0;  */
+    bottom:-6px;  
+transition-duration: 0.5s;
+}
+footer ul li:hover ::after{
+    width: 100%;
+}
+.hm{
+    text-decoration: none;
+    border:1px solid  white;
+    border-radius: 15px;
+    color:#fff;
+    background-color: orangered;
+    font-size: 15px;
+    font-family: verdana;
+    padding: 5px 10px;
+    margin-left: 50px;
+}
