@@ -120,8 +120,7 @@ background-color: orangered;
     height: auto;
 }
 
-
-nav {
+.navbar {
     display: flex;
     align-items: center;
     justify-content: space-between;

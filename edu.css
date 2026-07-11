@@ -59,7 +59,7 @@ text-align:center;
     border-left: none;
     border-top: none;
 }
-nav{
+.navbar{
     display:flex;
     align-items: center;
     justify-content: space-between;
