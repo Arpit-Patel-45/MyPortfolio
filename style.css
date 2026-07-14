@@ -72,13 +72,14 @@ nav ul li a:hover::after {
     align-items: center;
     justify-content: space-around;
     gap: 5rem;
+    
 }
 
 .intro {
-
     font-family: 'Poppins', 'Sands-serif';
     font-size: 30px;
     margin-top: 60px;
+    margin-left: 45px;
 }
 .profile {
     position: relative;
@@ -87,13 +88,11 @@ nav ul li a:hover::after {
     display: flex;
     justify-content: center;
     align-items: center;
-    
-    
     vertical-align: middle;
     transition-duration: 0.5s;
     transition: ease-in-out;
     margin-top: 80px;
-    
+    margin-right: 45px;
     
 }
 .background-spin{
