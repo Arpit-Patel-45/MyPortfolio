@@ -183,4 +183,14 @@ ul{
         justify-content: space-around;   
         margin: auto;     
     }
+    .contact-left{
+        width: auto;
+        margin-left: 15px;
+        margin-bottom: 20px;
+    }
+    .contact-right{
+        /* height: auto; */
+        width: auto;
+        margin-top: 30px;
+    }
  }

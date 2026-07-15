@@ -246,4 +246,14 @@ ul {
         justify-content: space-around;   
         margin: auto;     
     }
+    .detail{
+        flex-direction: column;
+        justify-content: center;
+        font-size: 10px;
+        margin-left: auto;
+
+    }
+    .detail h1{
+        font-size: 15px;
+    }
  }

@@ -155,4 +155,7 @@ ul{
         justify-content: space-around;   
         margin: auto;     
     }
+    .edu{
+        flex-direction: column;
+    }
  }

@@ -206,13 +206,27 @@ footer ul li:hover {
 
 @media(max-width:768px) {
     .navbar {
-        flex-direction: column;
-        gap: 20px;
-    }
+        /* flex-direction: column; */
+        gap: 10px;
 
+    }
+    .logo{
+        margin-left: 140px;
+    }
     .nav-links {
         flex-wrap: wrap;
-        justify-content: space-around;
-        margin: auto;
+        /* justify-content: space-around; */
+        /* margin: auto; */
     }
+    .intro{
+        line-height: 70px;
+        margin-left: 10px;
+    }
+    .intro h1 {
+        font-size: 40px;
+    }
+    .profile{
+        margin-top: 0px;
+    }
+
 }
