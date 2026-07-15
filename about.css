@@ -256,4 +256,8 @@ ul {
     .detail h1{
         font-size: 15px;
     }
+    .bottom ul li{
+        width:auto;
+    }
+    
  }

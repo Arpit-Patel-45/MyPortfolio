@@ -158,4 +158,7 @@ ul{
     .edu{
         flex-direction: column;
     }
+    .bottom ul li{
+        width:auto;
+    }
  }

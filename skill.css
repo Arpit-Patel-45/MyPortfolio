@@ -178,11 +178,14 @@ ul{
     }
     .sub-title{
         /* flex-direction: column; */
-        margin-left: 140px;
+        margin-left: 120px;
     }
     .bottom{
         margin-top: 600px;
         
+    }
+    .bottom ul li{
+        width:auto;
     }
 
     

@@ -228,5 +228,7 @@ footer ul li:hover {
     .profile{
         margin-top: 0px;
     }
-
+    .bottom ul li{
+        width:auto;
+    }
 }

@@ -193,4 +193,7 @@ ul{
         width: auto;
         margin-top: 30px;
     }
+    .bottom ul li{
+        width:auto;
+    }
  }
